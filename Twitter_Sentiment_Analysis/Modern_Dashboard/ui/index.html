@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Twitter Sentiment Analysis</title>
+    <!-- Modern Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Plotly.js -->
+    <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="glow-bg"></div>
+
+    <main class="dashboard">
+        <header class="glass-panel">
+            <div class="header-main">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    <h1>CognitivePulse</h1>
+                </div>
+                <div class="live-status">
+                    <span class="pulse"></span>
+                    Live Streaming Active
+                </div>
+            </div>
+            <p>Real-time NLP Twitter Sentiment Analysis</p>
+        </header>
+
+        <section class="stats-overview">
+            <div class="stat-card glass-panel positive">
+                <span class="label">Positive Sentiment</span>
+                <h2 id="stat-positive">--</h2>
+            </div>
+            <div class="stat-card glass-panel neutral">
+                <span class="label">Neutral Sentiment</span>
+                <h2 id="stat-neutral">--</h2>
+            </div>
+            <div class="stat-card glass-panel negative">
+                <span class="label">Negative Sentiment</span>
+                <h2 id="stat-negative">--</h2>
+            </div>
+        </section>
+
+        <section class="metrics-grid">
+            <div class="metric-card glass-panel">
+                <span class="label">Accuracy</span>
+                <p id="metric-accuracy">--</p>
+            </div>
+            <div class="metric-card glass-panel">
+                <span class="label">Precision</span>
+                <p id="metric-precision">--</p>
+            </div>
+            <div class="metric-card glass-panel">
+                <span class="label">Recall</span>
+                <p id="metric-recall">--</p>
+            </div>
+            <div class="metric-card glass-panel">
+                <span class="label">F1-Score</span>
+                <p id="metric-f1">--</p>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+            <div class="main-content">
+                <section class="charts-grid">
+                    <div class="chart-container glass-panel">
+                        <h3>Sentiment Distribution</h3>
+                        <div id="pie-chart"></div>
+                    </div>
+                    
+                    <div class="chart-container glass-panel">
+                        <h3>Sentiment Counts</h3>
+                        <div id="bar-chart"></div>
+                    </div>
+                </section>
+
+                <section class="chart-container glass-panel full-width">
+                    <h3>Sentiment Polarity Over Time</h3>
+                    <div id="timeline-chart"></div>
+                </section>
+
+                <section class="chart-container glass-panel full-width">
+                    <h3>Top Keywords (Word Cloud)</h3>
+                    <div id="word-cloud" class="word-cloud-container">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
+                <section class="live-input-section glass-panel">
+                    <h3>Analyze New Tweet (Live via NLP)</h3>
+                    <div class="input-container">
+                        <input type="text" id="tweet-input" placeholder="Type a mock tweet here..." />
+                        <button id="analyze-btn">Analyze</button>
+                    </div>
+                </section>
+
+                <section class="tweet-feed glass-panel">
+                    <div class="feed-header">
+                        <h3>Recent Classifications</h3>
+                        <div class="feed-controls">
+                            <select id="sentiment-filter">
+                                <option value="all">All Sentiments</option>
+                                <option value="positive">Positive Only</option>
+                                <option value="neutral">Neutral Only</option>
+                                <option value="negative">Negative Only</option>
+                            </select>
+                            <button id="export-btn" class="secondary-btn">Export CSV</button>
+                        </div>
+                    </div>
+                    <div class="feed-container" id="feed-container">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+            </div>
+
+            <aside class="sidebar">
+                <section class="hashtags-section glass-panel">
+                    <h3>Trending Hashtags</h3>
+                    <div id="hashtags-container" class="hashtags-cloud">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
+                <section class="top-comments-section glass-panel">
+                    <h3>Top Positive</h3>
+                    <div id="top-positive-container" class="mini-feed">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
+                <section class="top-comments-section glass-panel">
+                    <h3>Top Negative</h3>
+                    <div id="top-negative-container" class="mini-feed">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <footer class="about-section glass-panel">
+            <h3>About CognitivePulse (Big Data Edition)</h3>
+            <p>CognitivePulse is a high-performance Twitter sentiment analysis engine powered by **Apache Spark** and **Hadoop** ecosystem integration. It leverages distributed computing for processing real-time public discourse and visualizing emerging global trends.</p>
+            <div class="tech-stack">
+                <span>Apache Spark</span>
+                <span>Hadoop HDFS</span>
+                <span>FastAPI</span>
+                <span>TextBlob</span>
+                <span>Plotly.js</span>
+            </div>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,836 @@
+{
+    "metadata": {
+        "total_analyzed": 55,
+        "metrics": {
+            "accuracy": 0.842,
+            "precision": 0.815,
+            "recall": 0.829,
+            "f1_score": 0.822
+        }
+    },
+    "distribution": {
+        "Positive": 181,
+        "Negative": 135,
+        "Neutral": 39
+    },
+    "timeline": [
+        {
+            "hour": "00:00",
+            "avg_polarity": 0.35
+        },
+        {
+            "hour": "01:00",
+            "avg_polarity": -0.14
+        },
+        {
+            "hour": "02:00",
+            "avg_polarity": -0.02
+        },
+        {
+            "hour": "03:00",
+            "avg_polarity": -0.13
+        },
+        {
+            "hour": "04:00",
+            "avg_polarity": 0.15
+        },
+        {
+            "hour": "05:00",
+            "avg_polarity": -0.02
+        },
+        {
+            "hour": "06:00",
+            "avg_polarity": -0.03
+        },
+        {
+            "hour": "07:00",
+            "avg_polarity": 0.3
+        },
+        {
+            "hour": "08:00",
+            "avg_polarity": 0.08
+        },
+        {
+            "hour": "09:00",
+            "avg_polarity": 0.36
+        },
+        {
+            "hour": "10:00",
+            "avg_polarity": -0.08
+        },
+        {
+            "hour": "11:00",
+            "avg_polarity": -0.07
+        }
+    ],
+    "sample_tweets": [
+        {
+            "original": "I'm really struggling with the new Windows update, it's so slow. #Windows #TechFail",
+            "polarity": 0.012,
+            "label": "Neutral",
+            "time": "2026-04-27T12:02:16.235424",
+            "hashtags": [
+                "Windows",
+                "TechFail"
+            ]
+        },
+        {
+            "original": "Cybersecurity threats are on the rise. Make sure to use 2FA! #Security #Cyber",
+            "polarity": 0.625,
+            "label": "Positive",
+            "time": "2026-04-27T12:02:10.901122",
+            "hashtags": [
+                "Security",
+                "Cyber"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T12:02:05.477752",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        },
+        {
+            "original": "The ethical implications of AI are becoming more concerning every day. #AI #Ethics",
+            "polarity": 0.383,
+            "label": "Positive",
+            "time": "2026-04-27T12:02:00.131196",
+            "hashtags": [
+                "AI",
+                "Ethics"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:54.823729",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        },
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:49.407995",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "The ethical implications of AI are becoming more concerning every day. #AI #Ethics",
+            "polarity": 0.383,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:44.079507",
+            "hashtags": [
+                "AI",
+                "Ethics"
+            ]
+        },
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:38.638523",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:33.279325",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Why is the new iPhone so expensive? Not worth it. #Apple #iPhone",
+            "polarity": -0.171,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:27.900205",
+            "hashtags": [
+                "Apple",
+                "iPhone"
+            ]
+        },
+        {
+            "original": "Why is the new iPhone so expensive? Not worth it. #Apple #iPhone",
+            "polarity": -0.171,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:22.460919",
+            "hashtags": [
+                "Apple",
+                "iPhone"
+            ]
+        },
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:17.141655",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "The stock market is looking very volatile this morning. #Stocks #Economy",
+            "polarity": 0.2,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:11.398598",
+            "hashtags": [
+                "Stocks",
+                "Economy"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:04.714112",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Learning Rust has been a challenge but so rewarding. #Rust #Coding",
+            "polarity": 0.5,
+            "label": "Positive",
+            "time": "2026-04-27T12:00:57.281163",
+            "hashtags": [
+                "Rust",
+                "Coding"
+            ]
+        },
+        {
+            "original": "Quantum computing is no longer just science fiction. #Quantum #Science",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T12:00:30.385123",
+            "hashtags": [
+                "Quantum",
+                "Science"
+            ]
+        },
+        {
+            "original": "Learning Rust has been a challenge but so rewarding. #Rust #Coding",
+            "polarity": 0.5,
+            "label": "Positive",
+            "time": "2026-04-27T11:59:52.081001",
+            "hashtags": [
+                "Rust",
+                "Coding"
+            ]
+        },
+        {
+            "original": "OpenAI just released a new update for GPT-4o! This is insane. #AI #Tech",
+            "polarity": -0.415,
+            "label": "Negative",
+            "time": "2026-04-27T11:59:46.274678",
+            "hashtags": [
+                "AI",
+                "Tech"
+            ]
+        },
+        {
+            "original": "The ethical implications of AI are becoming more concerning every day. #AI #Ethics",
+            "polarity": 0.383,
+            "label": "Positive",
+            "time": "2026-04-27T11:59:40.223484",
+            "hashtags": [
+                "AI",
+                "Ethics"
+            ]
+        },
+        {
+            "original": "SpaceX just landed another rocket. Elon is a genius. #SpaceX #Mars",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:59:30.742500",
+            "hashtags": [
+                "SpaceX",
+                "Mars"
+            ]
+        },
+        {
+            "original": "Quantum computing is no longer just science fiction. #Quantum #Science",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:59:06.849771",
+            "hashtags": [
+                "Quantum",
+                "Science"
+            ]
+        },
+        {
+            "original": "Bitcoin is hitting new all-time highs today! To the moon! \ud83d\ude80 #Crypto #BTC",
+            "polarity": 0.213,
+            "label": "Positive",
+            "time": "2026-04-27T11:59:00.968356",
+            "hashtags": [
+                "Crypto",
+                "BTC"
+            ]
+        },
+        {
+            "original": "The stock market is looking very volatile this morning. #Stocks #Economy",
+            "polarity": 0.2,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:55.519014",
+            "hashtags": [
+                "Stocks",
+                "Economy"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:50.092441",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "The ethical implications of AI are becoming more concerning every day. #AI #Ethics",
+            "polarity": 0.383,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:44.665589",
+            "hashtags": [
+                "AI",
+                "Ethics"
+            ]
+        },
+        {
+            "original": "I'm really struggling with the new Windows update, it's so slow. #Windows #TechFail",
+            "polarity": 0.012,
+            "label": "Neutral",
+            "time": "2026-04-27T11:58:39.226439",
+            "hashtags": [
+                "Windows",
+                "TechFail"
+            ]
+        },
+        {
+            "original": "The stock market is looking very volatile this morning. #Stocks #Economy",
+            "polarity": 0.2,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:33.720705",
+            "hashtags": [
+                "Stocks",
+                "Economy"
+            ]
+        },
+        {
+            "original": "The environment is our priority. Let's go green! #GreenEnergy #Sustainability",
+            "polarity": -0.25,
+            "label": "Negative",
+            "time": "2026-04-27T11:58:28.223442",
+            "hashtags": [
+                "GreenEnergy",
+                "Sustainability"
+            ]
+        },
+        {
+            "original": "Bitcoin is hitting new all-time highs today! To the moon! \ud83d\ude80 #Crypto #BTC",
+            "polarity": 0.213,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:22.872102",
+            "hashtags": [
+                "Crypto",
+                "BTC"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:17.534040",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:12.047122",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Just integrated the new FastAPI backend. It's lightning fast! #Python #FastAPI",
+            "polarity": 0.193,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:06.573034",
+            "hashtags": [
+                "Python",
+                "FastAPI"
+            ]
+        },
+        {
+            "original": "The environment is our priority. Let's go green! #GreenEnergy #Sustainability",
+            "polarity": -0.25,
+            "label": "Negative",
+            "time": "2026-04-27T11:58:01.154104",
+            "hashtags": [
+                "GreenEnergy",
+                "Sustainability"
+            ]
+        },
+        {
+            "original": "Bitcoin is hitting new all-time highs today! To the moon! \ud83d\ude80 #Crypto #BTC",
+            "polarity": 0.213,
+            "label": "Positive",
+            "time": "2026-04-27T11:57:55.824405",
+            "hashtags": [
+                "Crypto",
+                "BTC"
+            ]
+        },
+        {
+            "original": "SpaceX just landed another rocket. Elon is a genius. #SpaceX #Mars",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:57:50.391663",
+            "hashtags": [
+                "SpaceX",
+                "Mars"
+            ]
+        },
+        {
+            "original": "SpaceX just landed another rocket. Elon is a genius. #SpaceX #Mars",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:57:44.964343",
+            "hashtags": [
+                "SpaceX",
+                "Mars"
+            ]
+        },
+        {
+            "original": "Learning Rust has been a challenge but so rewarding. #Rust #Coding",
+            "polarity": 0.5,
+            "label": "Positive",
+            "time": "2026-04-27T11:57:39.500424",
+            "hashtags": [
+                "Rust",
+                "Coding"
+            ]
+        },
+        {
+            "original": "Quantum computing is no longer just science fiction. #Quantum #Science",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:57:33.401799",
+            "hashtags": [
+                "Quantum",
+                "Science"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T11:57:24.126321",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        },
+        {
+            "original": "The stock market is looking very volatile this morning. #Stocks #Economy",
+            "polarity": 0.2,
+            "label": "Positive",
+            "time": "2026-04-27T11:57:17.889913",
+            "hashtags": [
+                "Stocks",
+                "Economy"
+            ]
+        },
+        {
+            "original": "OpenAI just released a new update for GPT-4o! This is insane. #AI #Tech",
+            "polarity": -0.415,
+            "label": "Negative",
+            "time": "2026-04-27T11:57:11.031213",
+            "hashtags": [
+                "AI",
+                "Tech"
+            ]
+        },
+        {
+            "original": "The environment is our priority. Let's go green! #GreenEnergy #Sustainability",
+            "polarity": -0.25,
+            "label": "Negative",
+            "time": "2026-04-27T11:57:05.178650",
+            "hashtags": [
+                "GreenEnergy",
+                "Sustainability"
+            ]
+        },
+        {
+            "original": "Why is the new iPhone so expensive? Not worth it. #Apple #iPhone",
+            "polarity": -0.171,
+            "label": "Negative",
+            "time": "2026-04-27T11:56:58.991000",
+            "hashtags": [
+                "Apple",
+                "iPhone"
+            ]
+        },
+        {
+            "original": "SpaceX just landed another rocket. Elon is a genius. #SpaceX #Mars",
+            "polarity": 0.0,
+            "label": "Neutral",
+            "time": "2026-04-27T11:56:53.361689",
+            "hashtags": [
+                "SpaceX",
+                "Mars"
+            ]
+        },
+        {
+            "original": "Cybersecurity threats are on the rise. Make sure to use 2FA! #Security #Cyber",
+            "polarity": 0.625,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:46.231990",
+            "hashtags": [
+                "Security",
+                "Cyber"
+            ]
+        },
+        {
+            "original": "Bitcoin is hitting new all-time highs today! To the moon! \ud83d\ude80 #Crypto #BTC",
+            "polarity": 0.213,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:39.637240",
+            "hashtags": [
+                "Crypto",
+                "BTC"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:33.584941",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:27.527758",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        },
+        {
+            "original": "Cybersecurity threats are on the rise. Make sure to use 2FA! #Security #Cyber",
+            "polarity": 0.625,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:21.681679",
+            "hashtags": [
+                "Security",
+                "Cyber"
+            ]
+        },
+        {
+            "original": "Tesla's new autopilot feature is mind-blowing. #Tesla #Future",
+            "polarity": 0.068,
+            "label": "Positive",
+            "time": "2026-04-27T11:56:15.653940",
+            "hashtags": [
+                "Tesla",
+                "Future"
+            ]
+        }
+    ],
+    "trending_hashtags": [
+        {
+            "tag": "ai",
+            "count": 7
+        },
+        {
+            "tag": "tesla",
+            "count": 7
+        },
+        {
+            "tag": "future",
+            "count": 7
+        },
+        {
+            "tag": "apple",
+            "count": 6
+        },
+        {
+            "tag": "iphone",
+            "count": 6
+        },
+        {
+            "tag": "crypto",
+            "count": 4
+        },
+        {
+            "tag": "btc",
+            "count": 4
+        },
+        {
+            "tag": "tech",
+            "count": 3
+        },
+        {
+            "tag": "security",
+            "count": 3
+        },
+        {
+            "tag": "cyber",
+            "count": 3
+        }
+    ],
+    "top_positive": [
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:33.279325",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T12:01:04.714112",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:50.092441",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:17.534040",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        },
+        {
+            "original": "Cloud migration completed successfully. DevOps for the win! #Cloud #DevOps",
+            "polarity": 0.875,
+            "label": "Positive",
+            "time": "2026-04-27T11:58:12.047122",
+            "hashtags": [
+                "Cloud",
+                "DevOps"
+            ]
+        }
+    ],
+    "top_negative": [
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:49.407995",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:38.638523",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "Meta's Metaverse feels like a ghost town. Very disappointed. #Meta #VR",
+            "polarity": -0.975,
+            "label": "Negative",
+            "time": "2026-04-27T12:01:17.141655",
+            "hashtags": [
+                "Meta",
+                "VR"
+            ]
+        },
+        {
+            "original": "OpenAI just released a new update for GPT-4o! This is insane. #AI #Tech",
+            "polarity": -0.415,
+            "label": "Negative",
+            "time": "2026-04-27T11:59:46.274678",
+            "hashtags": [
+                "AI",
+                "Tech"
+            ]
+        },
+        {
+            "original": "OpenAI just released a new update for GPT-4o! This is insane. #AI #Tech",
+            "polarity": -0.415,
+            "label": "Negative",
+            "time": "2026-04-27T11:57:11.031213",
+            "hashtags": [
+                "AI",
+                "Tech"
+            ]
+        }
+    ],
+    "keywords": [
+        {
+            "text": "new",
+            "size": 23
+        },
+        {
+            "text": "tesla",
+            "size": 14
+        },
+        {
+            "text": "iphone",
+            "size": 12
+        },
+        {
+            "text": "spacex",
+            "size": 8
+        },
+        {
+            "text": "autopilot",
+            "size": 7
+        },
+        {
+            "text": "feature",
+            "size": 7
+        },
+        {
+            "text": "mind",
+            "size": 7
+        },
+        {
+            "text": "blowing",
+            "size": 7
+        },
+        {
+            "text": "future",
+            "size": 7
+        },
+        {
+            "text": "quantum",
+            "size": 6
+        },
+        {
+            "text": "science",
+            "size": 6
+        },
+        {
+            "text": "rust",
+            "size": 6
+        },
+        {
+            "text": "expensive",
+            "size": 6
+        },
+        {
+            "text": "worth",
+            "size": 6
+        },
+        {
+            "text": "apple",
+            "size": 6
+        },
+        {
+            "text": "update",
+            "size": 5
+        },
+        {
+            "text": "openai",
+            "size": 3
+        },
+        {
+            "text": "released",
+            "size": 3
+        },
+        {
+            "text": "gpt",
+            "size": 3
+        },
+        {
+            "text": "insane",
+            "size": 3
+        },
+        {
+            "text": "tech",
+            "size": 3
+        },
+        {
+            "text": "cybersecurity",
+            "size": 3
+        },
+        {
+            "text": "threats",
+            "size": 3
+        },
+        {
+            "text": "rise",
+            "size": 3
+        },
+        {
+            "text": "make",
+            "size": 3
+        },
+        {
+            "text": "sure",
+            "size": 3
+        },
+        {
+            "text": "use",
+            "size": 3
+        },
+        {
+            "text": "2fa",
+            "size": 3
+        },
+        {
+            "text": "security",
+            "size": 3
+        },
+        {
+            "text": "cyber",
+            "size": 3
+        }
+    ]
+}
